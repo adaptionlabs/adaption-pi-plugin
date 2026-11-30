@@ -52,10 +52,11 @@ pi --model adaption/deepseek-v4-flash:high
 | `gemma-4-26b-a4b-it` | 256K | yes | — |
 | `nemotron-SEA-LION-v4.8-120b-a12b` | 262K | no | — |
 | `qwen-SEA-LION-v5-397b-a17b-plus` | 262K | yes | — |
+| `gemma-4-31b-it` | 256K | yes | — |
+| `qwen3.5-397b` | 131K | yes | — |
 
-pi shows only the models your key can use. The list updates from the Adaption
-API when pi starts. Models that cannot call tools are not listed, because pi
-needs tool calls to work.
+pi shows only the models your key can use. The list and the token limits update
+from the Adaption API when pi starts.
 
 ## Configuration
 
