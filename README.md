@@ -48,6 +48,8 @@ pi --model adaption/deepseek-v4-flash:high
 | `glm-5.2` | 786K | no | off, high, max |
 | `glm-5.3-flash` | 1M | no | low, high, max |
 | `deepseek-v4-flash` | 1M | no | off, low, high, max |
+| `qwen4-35b-a3b` | 1M | yes | low, high, xhigh |
+| `deepseek-v4.1-flash-1017` | 1M | yes | low, high, max |
 | `qwen3.8-27b` | 262K | yes | off, low, medium, xhigh |
 | `gemma-4-26b-a4b-it` | 256K | yes | — |
 | `nemotron-SEA-LION-v4.8-120b-a12b` | 262K | no | — |

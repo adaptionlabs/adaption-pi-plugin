@@ -48,6 +48,13 @@ test("models without a reasoning level table run with thinking off", () => {
 	assert.equal(model.thinkingLevelMap, undefined);
 });
 
+test("offers only the reasoning levels Adaption accepts", () => {
+	const levels = (id: string) =>
+		Object.values(modelsFromListing({ data: [{ id }] }, URL)[0].thinkingLevelMap ?? {}).filter(Boolean);
+	assert.deepEqual(levels("qwen4-35b-a3b"), ["low", "high", "xhigh"]);
+	assert.deepEqual(levels("deepseek-v4.1-flash-1017"), ["low", "high", "max"]);
+});
+
 test("rejects a response without a data list", () => {
 	assert.throws(() => modelsFromListing({ error: "nope" }, URL));
 });
