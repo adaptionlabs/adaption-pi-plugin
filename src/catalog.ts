@@ -30,6 +30,18 @@ export const KNOWN_MODELS: Readonly<Record<string, KnownModel>> = {
 		thinkingLevelMap: { off: "none", minimal: null, low: "low", medium: null, high: "high", xhigh: null, max: "max" },
 		cost: { input: 0.045, output: 0.14, cacheRead: 0.0015 },
 	},
+	"qwen4-35b-a3b": {
+		vision: true,
+		contextWindow: 1048576,
+		thinkingLevelMap: { off: null, minimal: null, low: "low", medium: null, high: "high", xhigh: "xhigh", max: null },
+		cost: { input: 0.06, output: 0.36, cacheRead: 0.003 },
+	},
+	"deepseek-v4.1-flash-1017": {
+		vision: true,
+		contextWindow: 1048576,
+		thinkingLevelMap: { off: null, minimal: null, low: "low", medium: null, high: "high", xhigh: null, max: "max" },
+		cost: { input: 0.3, output: 1.2, cacheRead: 0.006 },
+	},
 	"qwen3.8-27b": {
 		vision: true,
 		contextWindow: 262144,
